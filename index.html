@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skyland Skirmish - 2.5D Topside Demo</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="hud">
+      <div>
+        <h1>Skyland Skirmish</h1>
+        <p>WASD / Arrow Keys to move. Hold Shift to sprint.</p>
+      </div>
+      <div class="stats">
+        <div><span>Altitude</span><strong id="altitude">0</strong></div>
+        <div><span>Heading</span><strong id="heading">N</strong></div>
+      </div>
+    </div>
+    <canvas id="game" width="960" height="600" aria-label="2.5D topside viewport game"></canvas>
+    <div class="legend">
+      <div class="chip high">Highlands</div>
+      <div class="chip mid">Midlands</div>
+      <div class="chip low">Lowlands</div>
+      <div class="chip water">Water</div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
